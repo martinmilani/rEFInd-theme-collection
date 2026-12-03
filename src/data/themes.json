@@ -1,5 +1,21 @@
 [
   {
+    "id": "07362e1f-bbb3-4090-a88f-7d2ccb2e8b5c",
+    "name": "purrr-boot",
+    "description": "Minimal cat theme with line drawn kitties as OS icons, a cushion selector and a napping cat. Cream, night, OLED and purrr palettes, plus a Plymouth splash",
+    "link": "https://github.com/FaeArtz/purrr-boot",
+    "user": "FaeArtz",
+    "user_url": "https://github.com/FaeArtz",
+    "images": [
+      "/src/assets/purrr-boot.webp",
+      "/src/assets/purrr-boot-night.webp",
+      "/src/assets/purrr-boot-oled.webp",
+      "/src/assets/purrr-boot-purrr.webp"
+    ],
+    "creation_date": "2026-12-02T23:21:57Z",
+    "recently_added": true
+  },
+  {
     "id": "ec06335a-1bc0-4b02-8e34-034f6dc3181f",
     "name": "RefindPlus-bazzite-pneaple",
     "description": "Bazzite Pneaple theme for RefindPlus with bottom-positioned EFI tools using tool_row_tune",
