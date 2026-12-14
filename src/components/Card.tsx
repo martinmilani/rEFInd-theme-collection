@@ -19,7 +19,6 @@ export default function Card({
   slug,
   name,
   description,
-  link,
   user,
   user_url,
   images,
@@ -30,15 +29,13 @@ export default function Card({
     <div className="w-full">
       <div className="relative">
         <div className="aspect-video h-auto overflow-hidden rounded-lg transition duration-200 ease-in-out lg:hover:-translate-y-1 lg:hover:shadow-xl">
-          {images.length === 0 ? (
-            <a href={link} target="_blank" rel="noopener noreferrer">
+          <a href={`/themes/${slug}/`}>
+            {images.length === 0 ? (
               <ImagePlaceholder />
-            </a>
-          ) : (
-            <a href={link} target="_blank" rel="noopener noreferrer">
+            ) : (
               <ImageCarousel images={images} alt={name} />
-            </a>
-          )}
+            )}
+          </a>
         </div>
 
         <div className="px-1 py-4">
