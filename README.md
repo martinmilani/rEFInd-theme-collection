@@ -36,12 +36,19 @@ Feel free to open a [pull request](https://github.com/martinmilani/rEFInd-theme-
 
 Your work will be reviewed and, if accepted, added to the gallery with credit.
 
+## ☕ Support
+
+If this collection helped you, you can support it with a donation:
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/martinmilani)
+
 ## 📄 License
 
 This project is licensed under the [MIT License](https://opensource.org/licenses/MIT).
 
 You are free to use, modify or share the code and website content. Attribution is appreciated.  
 If you use or reference this collection, please consider linking back to the site:
+[refindthemes.com](https://refindthemes.com)
 
 ## 🧞 Commands
 
@@ -62,24 +69,4 @@ A scheduled job opens a weekly pull request with new themes (`src/data/themes.js
 
 ## 📈 Popularity ranking
 
-The "Popular" badges and filter are ranked by how often each theme's GitHub repo was clicked on the site in the last 90 days, using Google Analytics data. Before each build, `scripts/fetch-popularity.mjs` refreshes `src/data/popularity.json`. If GA credentials are missing or the request fails, it keeps the committed snapshot, so the build never breaks. A Netlify scheduled function (`netlify/functions/weekly-rebuild.mts`) rebuilds the site weekly so the ranking stays current.
-
-One-time setup:
-
-1. **Google Cloud:** create a project (or reuse one), enable the **Google Analytics Data API**, create a service account and download a JSON key for it.
-2. **Google Analytics:** go to Admin → Property access management and add the service account's email as a **Viewer**.
-3. **Netlify:** create a build hook for the `main` branch (Site configuration → Build & deploy → Build hooks), then add these environment variables:
-   - `GA_PROPERTY_ID`: `226481728`
-   - `GA_SERVICE_ACCOUNT_KEY`: the full contents of the JSON key
-   - `BUILD_HOOK_URL`: the build hook URL
-
-The next deploy log should then show `[popularity] wrote … links from the last 90 days`.
-
-### Search and filter analytics
-
-The gallery sends two GA events: `search` (`search_term`, `results_count`) and `select_filter` (`filter_name`). To report on them, register them once in GA under Admin → Custom definitions:
-
-- `filter_name`: an event-scoped custom dimension
-- `results_count`: a custom metric
-
-Searches with `results_count = 0` show what visitors look for and can't find.
+See [docs/popularity-ranking.md](docs/popularity-ranking.md) for how themes are ranked and how to set up Google Analytics.
