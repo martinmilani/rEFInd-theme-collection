@@ -12,12 +12,6 @@ export function themeSlug(link: string): string {
   return repoPath(link).replace(/\//g, "--").toLowerCase();
 }
 
-// Lowercased URL without query, fragment or trailing slash, used to match GA
-// click data to themes (keep in sync with scripts/fetch-popularity.mjs)
-export function normalizeLink(link: string): string {
-  return `https://github.com/${repoPath(link)}`.toLowerCase();
-}
-
 // Repo name, used as the install folder name
 export function repoName(link: string): string {
   return repoPath(link).split("/").pop() || "theme-name";

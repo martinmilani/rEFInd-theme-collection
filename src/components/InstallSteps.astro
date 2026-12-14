@@ -273,6 +273,8 @@ const cloneUrl = repoUrl
 </style>
 
 <script>
+  import { trackEvent } from "@src/utils/analytics";
+
   // One delegated handler covers every InstallSteps instance on the page
   document.addEventListener("click", async (event) => {
     const button = (event.target as Element | null)?.closest(".install-copy");
@@ -282,6 +284,8 @@ const cloneUrl = repoUrl
       await navigator.clipboard.writeText(text);
       button.textContent = "Copied";
       button.classList.add("is-copied");
+      // Feeds the "Popular" ranking (scripts/fetch-popularity.mjs)
+      trackEvent("copy_install_command");
     } catch {
       button.textContent = "Press Ctrl+C";
     }

@@ -39,9 +39,9 @@ const { theme, themes } = Astro.props as { theme: Theme; themes: Theme[] };
 const { name, description, link, user, user_url } = theme.data;
 const slug = themeSlug(link);
 const images = resolveThemeImages(theme);
-const { clicks } = getPopularity(themes);
+const { scores } = getPopularity(themes);
 
-// Same author first, then themes sharing a style keyword, then the most clicked
+// Same author first, then themes sharing a style keyword, then the most popular
 const styleOf = (t: Theme) =>
   STYLE_KEYWORDS.filter((re) =>
     re.test(`${t.data.name} ${t.data.description}`)
@@ -49,7 +49,7 @@ const styleOf = (t: Theme) =>
 const ownStyles = styleOf(theme);
 const others = themes
   .filter((t) => t.id !== theme.id)
-  .sort((a, b) => clicks[b.id] - clicks[a.id]);
+  .sort((a, b) => scores[b.id] - scores[a.id]);
 const related = [
   ...others.filter((t) => t.data.user === user),
   ...others.filter((t) => styleOf(t).some((re) => ownStyles.includes(re))),

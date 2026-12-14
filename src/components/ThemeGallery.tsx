@@ -92,7 +92,7 @@ export default function ThemeGallery({
           activeFilter === FilterType.NONE ||
           activeFilter === FilterType.ALL ||
           (activeFilter === FilterType.POPULAR &&
-            popularity.clicks[theme.id] > 0) ||
+            popularity.scores[theme.id] > 0) ||
           (activeFilter === FilterType.RECENTLY_ADDED &&
             theme.data.recently_added) ||
           (activeFilter === FilterType.ONLY_WITH_IMAGES &&
@@ -105,7 +105,7 @@ export default function ThemeGallery({
       .sort((a, b) => {
         // Popular lists the most clicked themes first
         if (activeFilter === FilterType.POPULAR) {
-          return popularity.clicks[b.id] - popularity.clicks[a.id];
+          return popularity.scores[b.id] - popularity.scores[a.id];
         }
 
         // First sort by recently_added (true comes first)
@@ -118,7 +118,7 @@ export default function ThemeGallery({
           new Date(a.data.creation_date).getTime()
         );
       });
-  }, [themesWithImages, searchQuery, activeFilter, popularity.clicks]);
+  }, [themesWithImages, searchQuery, activeFilter, popularity.scores]);
 
   // Report each submitted search once, with how many themes it found
   useEffect(() => {

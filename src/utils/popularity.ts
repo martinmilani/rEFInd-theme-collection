@@ -1,30 +1,35 @@
 import popularity from "@src/data/popularity.json";
-import { normalizeLink } from "@src/utils/themeSlug";
+import { themeSlug } from "@src/utils/themeSlug";
 import type { CollectionEntry } from "astro:content";
 
 const POPULAR_COUNT = 12;
-const POPULAR_MIN_CLICKS = 20;
+const POPULAR_MIN_SCORE = 20;
+// Copying an install command says much more than just opening the page
+const COPY_WEIGHT = 5;
 
-const clicksByLink: Record<string, number> = popularity.clicks;
+const statsBySlug: Record<string, { visitors: number; copiers: number }> =
+  popularity.themes;
 
 export type Popularity = {
-  // GitHub repo clicks from GA over `popularity.days`, keyed by theme id
-  clicks: Record<string, number>;
-  // Ids of the most clicked themes, which get the "Popular" badge
+  // Theme page visitors plus weighted command copies from GA over
+  // `popularity.days`, keyed by theme id
+  scores: Record<string, number>;
+  // Ids of the highest scoring themes, which get the "Popular" badge
   popularIds: string[];
 };
 
 export function getPopularity(themes: CollectionEntry<"themes">[]): Popularity {
-  const clicks: Record<string, number> = {};
+  const scores: Record<string, number> = {};
   for (const theme of themes) {
-    clicks[theme.id] = clicksByLink[normalizeLink(theme.data.link)] ?? 0;
+    const stats = statsBySlug[themeSlug(theme.data.link)];
+    scores[theme.id] = stats ? stats.visitors + COPY_WEIGHT * stats.copiers : 0;
   }
 
   const popularIds = themes
-    .filter((theme) => clicks[theme.id] >= POPULAR_MIN_CLICKS)
-    .sort((a, b) => clicks[b.id] - clicks[a.id])
+    .filter((theme) => scores[theme.id] >= POPULAR_MIN_SCORE)
+    .sort((a, b) => scores[b.id] - scores[a.id])
     .slice(0, POPULAR_COUNT)
     .map((theme) => theme.id);
 
-  return { clicks, popularIds };
+  return { scores, popularIds };
 }

@@ -1,156 +1,590 @@
 {
-  "generatedAt": "2026-10-21T01:30:00.000Z",
+  "generatedAt": "2026-12-14T01:37:06.608Z",
   "days": 90,
-  "clicks": {
-    "https://github.com/faeartz/refind-finn-term": 1207,
-    "https://github.com/littlebanbrick/refind-lite": 743,
-    "https://github.com/mehedi-codes/refind-regular-dark": 567,
-    "https://github.com/mehedi-codes/refind-minimalistic": 356,
-    "https://github.com/wi-fight-it/refind-digital-void": 306,
-    "https://github.com/astra-sparkle/minimal-taichi": 285,
-    "https://github.com/wi-fight-it/refind-demon-slayer": 267,
-    "https://github.com/phamhuulocforwork/refind-theme": 253,
-    "https://github.com/ni-ck-w/refind-ben-10": 251,
-    "https://github.com/gutlesscgh/refindttt": 245,
-    "https://github.com/blackma9ick/refind": 240,
-    "https://github.com/alexfullmoon/refind-bsxm1-theme": 233,
-    "https://github.com/yannis4444/matrix-refind": 224,
-    "https://github.com/pineapplelite/pneaple-boot-theme": 218,
-    "https://github.com/codesshaman/refind_sunset": 210,
-    "https://github.com/trickpattyfh20/tricky-refind": 208,
-    "https://github.com/zeeshan933/refind-themes": 178,
-    "https://github.com/pr0cella/refind-glassy": 177,
-    "https://github.com/fatelessdev/refind-calm": 158,
-    "https://github.com/killign/killign-refind": 156,
-    "https://github.com/awanwar/refind-fallout": 155,
-    "https://github.com/catppuccin/refind": 151,
-    "https://github.com/paradox-at/refind-minimal-rog": 143,
-    "https://github.com/nyoutaaa/refind-minimalist": 133,
-    "https://github.com/gutlesscgh/ronbm": 129,
-    "https://github.com/antsif-a/glow": 125,
-    "https://github.com/thilakshan2003/starwars-refind": 125,
-    "https://github.com/nilspvr/refind-nils": 120,
-    "https://github.com/maddiemewmews/refind-theme-themachine-poi": 115,
-    "https://github.com/wal-liu/refind-theme-regular": 110,
-    "https://github.com/evanpurkhiser/refind-minimal": 106,
-    "https://github.com/peteyyz/refind-neon": 100,
-    "https://github.com/almighty-loaf/refind-tokyo-night": 99,
-    "https://github.com/voduong404/refind-all-themes": 94,
-    "https://github.com/wooniety/refind-theme-genshin-impact": 93,
-    "https://github.com/adityagarg8/refind-minimal-modded": 91,
-    "https://github.com/gutlesscgh/refindttl": 91,
-    "https://github.com/asus-vivobook-s-14-m5406wa/refind-theme-oled": 89,
-    "https://github.com/danielscf/darkmini-custom": 86,
-    "https://github.com/jpmvferreira/refind-ambience-deer-and-fireflies": 86,
-    "https://github.com/jaltuna/refind-theme-nord": 85,
-    "https://github.com/nalf3in/yet-another-minimalist-refind-theme": 84,
-    "https://github.com/shyam-delvadiya/refind-theme": 83,
-    "https://github.com/anthon38/refind-black": 82,
-    "https://github.com/m3h3d1ha2an/refind-regular-dark": 81,
-    "https://github.com/thi-huynh01/refind-batmanneon": 80,
-    "https://github.com/aymaneallaoui/refind-theme": 80,
-    "https://github.com/senpaisubby/refind-sublime": 80,
-    "https://github.com/criticalpulsar/refind-efifetch": 79,
-    "https://github.com/valeria-fadeeva/linux-boot-efi": 77,
-    "https://github.com/toptensoftware/brads-refind-theme": 77,
-    "https://github.com/ussooraj/refind-synthwave": 73,
-    "https://github.com/databingo/refind_bex": 72,
-    "https://github.com/uzbeklinux/uzbek-refind-theme": 72,
-    "https://github.com/bobtagnil/alpaca-refind-theme": 71,
-    "https://github.com/riftsandroses/refind-retrogame": 70,
-    "https://github.com/phonot/terminal-bootloader": 68,
-    "https://github.com/jaimestill/refind-ultra": 65,
-    "https://github.com/taspol/refind-3d": 63,
-    "https://github.com/martibarimaff/refind-ow-theme": 63,
-    "https://github.com/scorpi-on/blackcatmuzzle-refind": 59,
-    "https://github.com/m3h3d1ha2an/refind-minimalistic": 57,
-    "https://github.com/gutleibmann/refind-theme-regular-minimalism": 56,
-    "https://github.com/chris1111/refind-shadow-ios": 56,
-    "https://github.com/dr-marco/refind-t480-theme": 56,
-    "https://github.com/ferls/lazagrub": 55,
-    "https://github.com/openfyde/fydeos-refind-theme": 54,
-    "https://github.com/fl-w/refind-minimal-dark": 53,
-    "https://github.com/zwzheng45/refind-phi": 53,
-    "https://github.com/kissycat/refind-minimal-dark": 52,
-    "https://github.com/lukechilds/refind-ambience": 51,
-    "https://github.com/noraj/refind-theme-regular": 50,
-    "https://github.com/m-l-p/refind-theme-yours": 47,
-    "https://github.com/matomatical/grey-apple": 46,
-    "https://github.com/peteyyz/refind-planets": 46,
-    "https://github.com/1j01/refind-theme-regular": 45,
-    "https://github.com/paradox1937/refind-celestial-theme": 45,
-    "https://github.com/kgoettler/ursamajor-refind": 44,
-    "https://github.com/kmyi/refind-theme-regular": 44,
-    "https://github.com/lindstream/dm-refind-theme": 43,
-    "https://github.com/llamawol/jopie": 43,
-    "https://github.com/2729-gumi/refind-black-background": 42,
-    "https://github.com/quantrancse/refind-minimal-themes": 42,
-    "https://github.com/apachiww/refind-bk": 41,
-    "https://github.com/euiat/refind-theme-euiat": 41,
-    "https://github.com/bobafetthotmail/refind-theme-regular": 40,
-    "https://github.com/nonissue/refind-black-hires": 39,
-    "https://github.com/delania-oliveira/refind-gruvbox-theme": 38,
-    "https://github.com/s4bbir/refind-lotm": 36,
-    "https://github.com/mia-riezebos/refind-maelstrom": 36,
-    "https://github.com/drunckj/refind-minimal-drunkcj": 35,
-    "https://github.com/pilltime/refind-minimal-dark": 34,
-    "https://github.com/abraha2d/refind-theme": 34,
-    "https://github.com/chris1111/shadow-refind": 34,
-    "https://github.com/chris1111/refind-metal-frame": 34,
-    "https://github.com/azmainadel/refind-rainy-ambience": 33,
-    "https://github.com/hashhar/refind-theme": 33,
-    "https://github.com/mustaqimm/dm": 31,
-    "https://github.com/shovelflow/refind-lc-theme": 30,
-    "https://github.com/g00dx/ret-boot": 30,
-    "https://github.com/itsrdb/refind-snow": 30,
-    "https://github.com/suprstarrd/refind": 30,
-    "https://github.com/castelldev/refind-castell": 29,
-    "https://github.com/diegodorado/refind-diegodorado-theme": 28,
-    "https://github.com/fjorge0/refind-theme-black": 27,
-    "https://github.com/dotqaghan/refind-theme-oled": 27,
-    "https://github.com/rswilli/refind-custom-theme": 26,
-    "https://github.com/chrisae9/refind-mountain": 29,
-    "https://github.com/g00dx/pac-boot": 26,
-    "https://github.com/fantailed/refind-maia-reskin": 24,
-    "https://github.com/iamcco/next-theme": 24,
-    "https://github.com/lkwq007/refind-zju": 24,
-    "https://github.com/matpratta/refind-wolfe": 24,
-    "https://github.com/nuhddy/refind-monochrome-theme": 23,
-    "https://github.com/pixix4/refind-nox": 23,
-    "https://github.com/ajlende/refind-dawn": 22,
-    "https://github.com/arnav-1997/refind-custom-dark": 22,
-    "https://github.com/tedski999/custom-bootloader": 22,
-    "https://github.com/wiredhikari/refind-theme": 22,
-    "https://github.com/patricol/refind-material-theme": 21,
-    "https://github.com/stark-sparking/minimal-taichi": 21,
-    "https://github.com/chris1111/icon-set-darkgrey-refind": 21,
-    "https://github.com/shoxjaxon-atabayev/refind-lumen": 20,
-    "https://github.com/slywnow/hi-dark": 19,
-    "https://github.com/indgy/refind-bsd-black": 19,
-    "https://github.com/samuelmeuli/refind-theme-dark": 19,
-    "https://github.com/bmrips/refind-theme-simple": 18,
-    "https://github.com/aliciatransmuted/refind-wildside": 17,
-    "https://github.com/th3pi/refind-custom-boot-manager-with-darkext-theme": 17,
-    "https://github.com/lightair/darkmini": 15,
-    "https://github.com/slywnow/hi-themes-refind": 15,
-    "https://github.com/sihann/refind-gruvbox-theme": 15,
-    "https://github.com/betatester41/refind-metro": 14,
-    "https://github.com/aliciatransmuted/refind-details": 13,
-    "https://github.com/aliciatransmuted/refind-splash": 13,
-    "https://github.com/sammynashed/refind-choose-your-fate": 13,
-    "https://github.com/2kabhishek/refind2k": 12,
-    "https://github.com/danivals/refind-lc-theme": 9,
-    "https://github.com/danirabbit/refind-theme-elementary": 9,
-    "https://github.com/aliciatransmuted/refind-indulgence": 8,
-    "https://github.com/korvnn/refind-korvnn-theme": 8,
-    "https://github.com/aliciatransmuted/refind-chalkboard": 7,
-    "https://github.com/zero-fork-storage/refind-pachirisu": 7,
-    "https://github.com/aperinik/refind-theme": 7,
-    "https://github.com/johntrentoncary/refind-metro": 6,
-    "https://github.com/duangsuse/cachyos-bl": 6,
-    "https://github.com/kassuro/simple-refind": 6,
-    "https://github.com/korsakjakub/refind-arch-minimalist-theme": 6,
-    "https://github.com/zeroday0619/refind-pachirisu": 5,
-    "https://github.com/martinmilani/refind-theme-collection": 4
+  "themes": {
+    "1j01--refind-theme-regular": {
+      "visitors": 15,
+      "copiers": 0
+    },
+    "2729-gumi--refind-black-background": {
+      "visitors": 8,
+      "copiers": 0
+    },
+    "2kabhishek--refind2k": {
+      "visitors": 2,
+      "copiers": 0
+    },
+    "abraha2d--refind-theme": {
+      "visitors": 13,
+      "copiers": 0
+    },
+    "adityagarg8--refind-minimal-modded": {
+      "visitors": 13,
+      "copiers": 0
+    },
+    "ajlende--refind-dawn": {
+      "visitors": 10,
+      "copiers": 0
+    },
+    "alexfullmoon--refind-bsxm1-theme": {
+      "visitors": 83,
+      "copiers": 0
+    },
+    "aliciatransmuted--refind-chalkboard": {
+      "visitors": 5,
+      "copiers": 0
+    },
+    "aliciatransmuted--refind-details": {
+      "visitors": 6,
+      "copiers": 0
+    },
+    "aliciatransmuted--refind-indulgence": {
+      "visitors": 1,
+      "copiers": 0
+    },
+    "aliciatransmuted--refind-splash": {
+      "visitors": 6,
+      "copiers": 0
+    },
+    "aliciatransmuted--refind-wildside": {
+      "visitors": 4,
+      "copiers": 0
+    },
+    "almighty-loaf--refind-tokyo-night": {
+      "visitors": 13,
+      "copiers": 0
+    },
+    "anthon38--refind-black": {
+      "visitors": 6,
+      "copiers": 0
+    },
+    "antsif-a--glow": {
+      "visitors": 11,
+      "copiers": 0
+    },
+    "apachiww--refind-bk": {
+      "visitors": 4,
+      "copiers": 0
+    },
+    "aperinik--refind-theme": {
+      "visitors": 14,
+      "copiers": 0
+    },
+    "arnav-1997--refind-custom-dark": {
+      "visitors": 4,
+      "copiers": 0
+    },
+    "astra-sparkle--minimal-taichi": {
+      "visitors": 36,
+      "copiers": 0
+    },
+    "asus-vivobook-s-14-m5406wa--refind-theme-oled": {
+      "visitors": 9,
+      "copiers": 0
+    },
+    "awanwar--refind-fallout": {
+      "visitors": 8,
+      "copiers": 0
+    },
+    "aymaneallaoui--refind-theme": {
+      "visitors": 10,
+      "copiers": 0
+    },
+    "azmainadel--refind-rainy-ambience": {
+      "visitors": 10,
+      "copiers": 0
+    },
+    "betatester41--refind-metro": {
+      "visitors": 4,
+      "copiers": 0
+    },
+    "blackma9ick--refind": {
+      "visitors": 3,
+      "copiers": 0
+    },
+    "bmrips--refind-theme-simple": {
+      "visitors": 11,
+      "copiers": 0
+    },
+    "bobafetthotmail--refind-theme-regular": {
+      "visitors": 13,
+      "copiers": 0
+    },
+    "bobtagnil--alpaca-refind-theme": {
+      "visitors": 3,
+      "copiers": 0
+    },
+    "castelldev--refind-castell": {
+      "visitors": 4,
+      "copiers": 0
+    },
+    "catppuccin--refind": {
+      "visitors": 14,
+      "copiers": 0
+    },
+    "chris1111--icon-set-darkgrey-refind": {
+      "visitors": 5,
+      "copiers": 0
+    },
+    "chris1111--refind-metal-frame": {
+      "visitors": 3,
+      "copiers": 0
+    },
+    "chris1111--refind-shadow-ios": {
+      "visitors": 7,
+      "copiers": 0
+    },
+    "chris1111--shadow-refind": {
+      "visitors": 2,
+      "copiers": 0
+    },
+    "chrisae9--refind-mountain": {
+      "visitors": 4,
+      "copiers": 0
+    },
+    "codesshaman--refind_sunset": {
+      "visitors": 11,
+      "copiers": 0
+    },
+    "criticalpulsar--refind-efifetch": {
+      "visitors": 9,
+      "copiers": 0
+    },
+    "danielscf--darkmini-custom": {
+      "visitors": 10,
+      "copiers": 0
+    },
+    "danirabbit--refind-theme-elementary": {
+      "visitors": 5,
+      "copiers": 0
+    },
+    "databingo--refind_bex": {
+      "visitors": 7,
+      "copiers": 0
+    },
+    "delania-oliveira--refind-gruvbox-theme": {
+      "visitors": 4,
+      "copiers": 0
+    },
+    "diegodorado--refind-diegodorado-theme": {
+      "visitors": 5,
+      "copiers": 0
+    },
+    "dotqaghan--refind-theme-oled": {
+      "visitors": 4,
+      "copiers": 0
+    },
+    "dr-marco--refind-t480-theme": {
+      "visitors": 3,
+      "copiers": 0
+    },
+    "drunckj--refind-minimal-drunkcj": {
+      "visitors": 2,
+      "copiers": 0
+    },
+    "euiat--refind-theme-euiat": {
+      "visitors": 12,
+      "copiers": 0
+    },
+    "evanpurkhiser--refind-minimal": {
+      "visitors": 39,
+      "copiers": 0
+    },
+    "faeartz--purrr-boot": {
+      "visitors": 14,
+      "copiers": 0
+    },
+    "faeartz--refind-finn-term": {
+      "visitors": 52,
+      "copiers": 0
+    },
+    "fantailed--refind-maia-reskin": {
+      "visitors": 4,
+      "copiers": 0
+    },
+    "fatelessdev--refind-calm": {
+      "visitors": 35,
+      "copiers": 0
+    },
+    "ferls--lazagrub": {
+      "visitors": 5,
+      "copiers": 0
+    },
+    "fjorge0--refind-theme-black": {
+      "visitors": 3,
+      "copiers": 0
+    },
+    "fl-w--refind-minimal-dark": {
+      "visitors": 26,
+      "copiers": 0
+    },
+    "g00dx--pac-boot": {
+      "visitors": 4,
+      "copiers": 0
+    },
+    "g00dx--ret-boot": {
+      "visitors": 5,
+      "copiers": 0
+    },
+    "gutleibmann--refind-theme-regular-minimalism": {
+      "visitors": 12,
+      "copiers": 0
+    },
+    "gutlesscgh--refindttl": {
+      "visitors": 7,
+      "copiers": 0
+    },
+    "gutlesscgh--refindttt": {
+      "visitors": 25,
+      "copiers": 0
+    },
+    "gutlesscgh--ronbm": {
+      "visitors": 5,
+      "copiers": 0
+    },
+    "hashhar--refind-theme": {
+      "visitors": 5,
+      "copiers": 0
+    },
+    "iamcco--next-theme": {
+      "visitors": 9,
+      "copiers": 0
+    },
+    "indgy--refind-bsd-black": {
+      "visitors": 3,
+      "copiers": 0
+    },
+    "itsrdb--refind-snow": {
+      "visitors": 4,
+      "copiers": 0
+    },
+    "jaimestill--refind-ultra": {
+      "visitors": 9,
+      "copiers": 0
+    },
+    "jaltuna--refind-theme-nord": {
+      "visitors": 10,
+      "copiers": 0
+    },
+    "johntrentoncary--refind-metro": {
+      "visitors": 1,
+      "copiers": 0
+    },
+    "jpmvferreira--refind-ambience-deer-and-fireflies": {
+      "visitors": 7,
+      "copiers": 0
+    },
+    "kassuro--simple-refind": {
+      "visitors": 2,
+      "copiers": 0
+    },
+    "kgoettler--ursamajor-refind": {
+      "visitors": 6,
+      "copiers": 0
+    },
+    "killign--killign-refind": {
+      "visitors": 17,
+      "copiers": 0
+    },
+    "kissycat--refind-minimal-dark": {
+      "visitors": 2,
+      "copiers": 0
+    },
+    "kmyi--refind-theme-regular": {
+      "visitors": 4,
+      "copiers": 0
+    },
+    "korvnn--refind-korvnn-theme": {
+      "visitors": 12,
+      "copiers": 0
+    },
+    "lightair--darkmini": {
+      "visitors": 5,
+      "copiers": 0
+    },
+    "lindstream--dm-refind-theme": {
+      "visitors": 6,
+      "copiers": 0
+    },
+    "littlebanbrick--refind-lite": {
+      "visitors": 60,
+      "copiers": 0
+    },
+    "lkwq007--refind-zju": {
+      "visitors": 4,
+      "copiers": 0
+    },
+    "llamawol--jopie": {
+      "visitors": 9,
+      "copiers": 0
+    },
+    "lukechilds--refind-ambience": {
+      "visitors": 10,
+      "copiers": 0
+    },
+    "m-l-p--refind-theme-yours": {
+      "visitors": 3,
+      "copiers": 0
+    },
+    "maddiemewmews--refind-theme-themachine-poi": {
+      "visitors": 10,
+      "copiers": 0
+    },
+    "martibarimaff--refind-ow-theme": {
+      "visitors": 9,
+      "copiers": 0
+    },
+    "matomatical--grey-apple": {
+      "visitors": 12,
+      "copiers": 0
+    },
+    "matpratta--refind-wolfe": {
+      "visitors": 2,
+      "copiers": 0
+    },
+    "mehedi-codes--refind-minimalistic": {
+      "visitors": 29,
+      "copiers": 0
+    },
+    "mehedi-codes--refind-regular-dark": {
+      "visitors": 26,
+      "copiers": 0
+    },
+    "mia-riezebos--refind-maelstrom": {
+      "visitors": 5,
+      "copiers": 0
+    },
+    "mustaqimm--dm": {
+      "visitors": 6,
+      "copiers": 0
+    },
+    "nalf3in--yet-another-minimalist-refind-theme": {
+      "visitors": 4,
+      "copiers": 0
+    },
+    "ni-ck-w--refind-ben-10": {
+      "visitors": 3,
+      "copiers": 0
+    },
+    "nilspvr--refind-nils": {
+      "visitors": 8,
+      "copiers": 0
+    },
+    "nonissue--refind-black-hires": {
+      "visitors": 6,
+      "copiers": 0
+    },
+    "noraj--refind-theme-regular": {
+      "visitors": 11,
+      "copiers": 0
+    },
+    "nuhddy--refind-monochrome-theme": {
+      "visitors": 5,
+      "copiers": 0
+    },
+    "nyoutaaa--refind-minimalist": {
+      "visitors": 11,
+      "copiers": 0
+    },
+    "openfyde--fydeos-refind-theme": {
+      "visitors": 19,
+      "copiers": 0
+    },
+    "paradox-at--refind-minimal-rog": {
+      "visitors": 8,
+      "copiers": 0
+    },
+    "paradox1937--refind-celestial-theme": {
+      "visitors": 9,
+      "copiers": 0
+    },
+    "patricol--refind-material-theme": {
+      "visitors": 3,
+      "copiers": 0
+    },
+    "peteyyz--refind-neon": {
+      "visitors": 5,
+      "copiers": 0
+    },
+    "peteyyz--refind-planets": {
+      "visitors": 1,
+      "copiers": 0
+    },
+    "phamhuulocforwork--refind-theme": {
+      "visitors": 17,
+      "copiers": 0
+    },
+    "phonot--terminal-bootloader": {
+      "visitors": 6,
+      "copiers": 0
+    },
+    "pilltime--refind-minimal-dark": {
+      "visitors": 8,
+      "copiers": 0
+    },
+    "pineapplelite--pneaple-boot-theme": {
+      "visitors": 16,
+      "copiers": 0
+    },
+    "pixix4--refind-nox": {
+      "visitors": 7,
+      "copiers": 0
+    },
+    "pr0cella--refind-glassy": {
+      "visitors": 22,
+      "copiers": 0
+    },
+    "quantrancse--refind-minimal-themes": {
+      "visitors": 15,
+      "copiers": 0
+    },
+    "riftsandroses--refind-retrogame": {
+      "visitors": 8,
+      "copiers": 0
+    },
+    "rswilli--refind-custom-theme": {
+      "visitors": 4,
+      "copiers": 0
+    },
+    "s4bbir--refind-lotm": {
+      "visitors": 53,
+      "copiers": 0
+    },
+    "sammynashed--refind-choose-your-fate": {
+      "visitors": 36,
+      "copiers": 0
+    },
+    "samuelmeuli--refind-theme-dark": {
+      "visitors": 13,
+      "copiers": 0
+    },
+    "scorpi-on--blackcatmuzzle-refind": {
+      "visitors": 2,
+      "copiers": 0
+    },
+    "scriptingcoral--material3-boot": {
+      "visitors": 25,
+      "copiers": 0
+    },
+    "senpaisubby--refind-sublime": {
+      "visitors": 10,
+      "copiers": 0
+    },
+    "shovelflow--refind-lc-theme": {
+      "visitors": 3,
+      "copiers": 0
+    },
+    "shoxjaxon-atabayev--refind-lumen": {
+      "visitors": 27,
+      "copiers": 0
+    },
+    "shyam-delvadiya--refind-theme": {
+      "visitors": 8,
+      "copiers": 0
+    },
+    "sihann--refind-gruvbox-theme": {
+      "visitors": 8,
+      "copiers": 0
+    },
+    "slywnow--hi-dark": {
+      "visitors": 2,
+      "copiers": 0
+    },
+    "slywnow--hi-themes-refind": {
+      "visitors": 7,
+      "copiers": 0
+    },
+    "suprstarrd--refind": {
+      "visitors": 3,
+      "copiers": 0
+    },
+    "taspol--refind-3d": {
+      "visitors": 6,
+      "copiers": 0
+    },
+    "tedski999--custom-bootloader": {
+      "visitors": 5,
+      "copiers": 0
+    },
+    "th3pi--refind-custom-boot-manager-with-darkext-theme": {
+      "visitors": 3,
+      "copiers": 0
+    },
+    "thi-huynh01--refind-batmanneon": {
+      "visitors": 2,
+      "copiers": 0
+    },
+    "thilakshan2003--starwars-refind": {
+      "visitors": 10,
+      "copiers": 0
+    },
+    "toptensoftware--brads-refind-theme": {
+      "visitors": 11,
+      "copiers": 0
+    },
+    "trickpattyfh20--tricky-refind": {
+      "visitors": 26,
+      "copiers": 0
+    },
+    "ussooraj--refind-synthwave": {
+      "visitors": 10,
+      "copiers": 0
+    },
+    "uzbeklinux--uzbek-refind-theme": {
+      "visitors": 7,
+      "copiers": 0
+    },
+    "valeria-fadeeva--linux-boot-efi": {
+      "visitors": 10,
+      "copiers": 0
+    },
+    "voduong404--refind-all-themes": {
+      "visitors": 9,
+      "copiers": 0
+    },
+    "wal-liu--refind-theme-regular": {
+      "visitors": 9,
+      "copiers": 0
+    },
+    "wi-fight-it--refind-demon-slayer": {
+      "visitors": 18,
+      "copiers": 0
+    },
+    "wi-fight-it--refind-digital-void": {
+      "visitors": 34,
+      "copiers": 0
+    },
+    "wiredhikari--refind-theme": {
+      "visitors": 8,
+      "copiers": 0
+    },
+    "wooniety--refind-theme-genshin-impact": {
+      "visitors": 8,
+      "copiers": 0
+    },
+    "yannis4444--matrix-refind": {
+      "visitors": 9,
+      "copiers": 0
+    },
+    "zany130--refindplus-bazzite-pneaple": {
+      "visitors": 23,
+      "copiers": 0
+    },
+    "zeeshan933--refind-themes": {
+      "visitors": 15,
+      "copiers": 0
+    },
+    "zero-fork-storage--refind-pachirisu": {
+      "visitors": 3,
+      "copiers": 0
+    },
+    "zeroday0619--refind-pachirisu": {
+      "visitors": 5,
+      "copiers": 0
+    },
+    "zwzheng45--refind-phi": {
+      "visitors": 2,
+      "copiers": 0
+    }
   }
 }
