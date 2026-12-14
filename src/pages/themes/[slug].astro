@@ -89,27 +89,28 @@ const metaDescription = (
 >
   <Header />
   <main class="container mx-auto px-4 pb-16 pt-24 lg:pb-24">
-    <nav aria-label="Breadcrumb" class="mx-auto mb-6 max-w-5xl text-sm">
-      <ol
-        class="flex flex-wrap items-center gap-2 text-gray-500 dark:text-gray-400"
-      >
-        <li>
-          <a href="/" class="transition hover:text-dracula-400">All themes</a>
-        </li>
-        <li aria-hidden="true">/</li>
-        <li aria-current="page" class="text-gray-900 dark:text-white">
-          {name}
-        </li>
-      </ol>
-    </nav>
-
-    <article class="mx-auto max-w-5xl">
-      <header
-        class="mb-8 flex flex-col gap-6 md:flex-row md:items-end md:justify-between"
-      >
-        <div>
+    <article class="mx-auto max-w-[75rem]">
+      <div class="grid items-start gap-8 lg:grid-cols-[minmax(0,1fr)_18.75rem]">
+        <header class="lg:col-start-2 lg:row-start-1">
+          <a
+            id="back-home"
+            href="/"
+            class="mb-4 inline-flex items-center gap-x-2 rounded py-2 font-medium text-gray-900 transition hover:text-dracula-600 focus:outline-none focus-visible:ring-2 focus-visible:ring-dracula-500 dark:text-white dark:hover:text-dracula-300"
+          >
+            <svg
+              aria-hidden="true"
+              class="size-4"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              ><path d="M19 12H5M12 19l-7-7 7-7"></path></svg
+            >All themes
+          </a>
           <h1
-            class="text-pretty text-3xl font-extrabold tracking-tight text-gray-900 dark:text-white md:text-5xl"
+            class="text-pretty break-words text-3xl font-extrabold tracking-tight text-gray-900 dark:text-white md:text-4xl"
           >
             {name}
           </h1>
@@ -125,38 +126,48 @@ const metaDescription = (
               ><GitHubIcon class="size-4" />{user}</a
             >
           </p>
+          <div class="mt-6 flex flex-col gap-3 sm:flex-row lg:flex-col">
+            <a
+              id="to-install"
+              href="#install"
+              class="inline-flex items-center justify-center rounded-lg bg-dracula-700 px-5 py-3 text-sm font-medium text-white transition hover:bg-dracula-800 focus:outline-none focus-visible:ring-4 focus-visible:ring-dracula-200 dark:bg-dracula-600 dark:hover:bg-dracula-700 dark:focus-visible:ring-dracula-800"
+              >How to install</a
+            >
+            <a
+              href={link}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center gap-x-2 rounded-lg border border-gray-300 px-5 py-3 text-sm font-medium text-gray-900 transition hover:border-dracula-400 hover:text-dracula-600 focus:outline-none focus-visible:ring-4 focus-visible:ring-dracula-200 dark:border-gray-600 dark:text-white dark:hover:border-dracula-400 dark:hover:text-dracula-300 dark:focus-visible:ring-dracula-800"
+              ><GitHubIcon class="size-5" />View on GitHub</a
+            >
+          </div>
+        </header>
+
+        <div class="min-w-0 lg:col-start-1 lg:row-start-1">
+          <div data-vt={slug} class="overflow-hidden rounded-lg">
+            {
+              images.length > 0 ? (
+                <ImageCarousel
+                  client:visible
+                  images={images}
+                  alt={`${name} rEFInd theme preview`}
+                  priority
+                />
+              ) : (
+                <ImagePlaceholder />
+              )
+            }
+          </div>
+
+          {
+            summary && (
+              <p class="mt-6 max-w-3xl text-pretty text-lg text-gray-500 dark:text-gray-400">
+                {summary}
+              </p>
+            )
+          }
         </div>
-        <a
-          href={link}
-          target="_blank"
-          rel="noopener noreferrer"
-          class="inline-flex shrink-0 items-center justify-center gap-x-2 rounded-lg bg-dracula-600 px-5 py-3 text-sm font-medium text-white transition hover:bg-dracula-700 focus:outline-none focus-visible:ring-4 focus-visible:ring-dracula-200 dark:focus-visible:ring-dracula-800"
-          ><GitHubIcon class="size-5" />View on GitHub</a
-        >
-      </header>
-
-      <div data-vt={slug} class="overflow-hidden rounded-lg">
-        {
-          images.length > 0 ? (
-            <ImageCarousel
-              client:visible
-              images={images}
-              alt={`${name} rEFInd theme preview`}
-              priority
-            />
-          ) : (
-            <ImagePlaceholder />
-          )
-        }
       </div>
-
-      {
-        summary && (
-          <p class="mt-6 max-w-3xl text-pretty text-lg text-gray-500 dark:text-gray-400">
-            {summary}
-          </p>
-        )
-      }
 
       <InstallGuide
         name={name}
@@ -219,4 +230,26 @@ const metaDescription = (
   </main>
   <FAQ />
   <Footer />
+  <script>
+    // Jump to the steps without adding a history entry, so that "All themes"
+    // still goes back to the gallery
+    document
+      .getElementById("to-install")
+      ?.addEventListener("click", (event) => {
+        event.preventDefault();
+        location.replace("#install");
+      });
+
+    // Coming from the gallery, go back in history so it keeps its scroll
+    // position and filters. Otherwise the link just opens the home page.
+    document.getElementById("back-home")?.addEventListener("click", (event) => {
+      const from = document.referrer && new URL(document.referrer);
+      const modified =
+        event.metaKey || event.ctrlKey || event.shiftKey || event.altKey;
+      if (modified || !from) return;
+      if (from.origin !== location.origin || from.pathname !== "/") return;
+      event.preventDefault();
+      history.back();
+    });
+  </script>
 </Layout>
