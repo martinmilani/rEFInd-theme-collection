@@ -87,6 +87,9 @@ const metaDescription = (
     image: images[0]
   })}
 >
+  <!-- Don't render until the image to morph into is parsed: wait for the section
+    after it -->
+  <link slot="head" rel="expect" href="#install" blocking="render" />
   <Header />
   <main class="container mx-auto px-4 pb-16 pt-24 lg:pb-24">
     <article class="mx-auto max-w-[75rem]">

@@ -97,6 +97,19 @@ const fullImageUrl = new URL(image, url).toString();
         document.documentElement.classList.remove("dark");
       }
     </script>
+    <!--
+      Animate navigation between pages where the browser supports it. Inline on
+      purpose: the browser reads this opt-in as soon as <body> is parsed, which
+      can be before an external stylesheet has arrived.
+    -->
+    <style is:inline>
+      @media (prefers-reduced-motion: no-preference) {
+        @view-transition {
+          navigation: auto;
+        }
+      }
+    </style>
+    <slot name="head" />
     <script is:inline>
       // Morph the theme image between a card and its preview page. Only the
       // element matching the theme being opened (or left) gets named, at the
@@ -148,13 +161,6 @@ const fullImageUrl = new URL(image, url).toString();
   </body>
 </html>
 <style is:global>
-  /* Animate navigation between pages where the browser supports it */
-  @media (prefers-reduced-motion: no-preference) {
-    @view-transition {
-      navigation: auto;
-    }
-  }
-
   /* Keep the image's rounded corners while it morphs */
   ::view-transition-group(theme-preview) {
     overflow: hidden;
