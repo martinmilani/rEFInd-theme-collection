@@ -1,5 +1,57 @@
 [
   {
+    "id": "289dc723-be67-47a3-ac15-5c66fef1bf4a",
+    "name": "fallout-refind-theme",
+    "description": "Fallout rEFInd theme",
+    "link": "https://github.com/AlexFyod/fallout-refind-theme",
+    "user": "AlexFyod",
+    "user_url": "https://github.com/AlexFyod",
+    "images": [
+      "/src/assets/fallout-refind-theme.webp"
+    ],
+    "creation_date": "2026-11-28T10:52:44Z",
+    "recently_added": true
+  },
+  {
+    "id": "0fd1944a-8989-451d-b461-79da3f7df981",
+    "name": "rEFInd-mono",
+    "description": "My refind theme",
+    "link": "https://github.com/piyushify/rEFInd-mono",
+    "user": "piyushify",
+    "user_url": "https://github.com/piyushify",
+    "images": [
+      "/src/assets/refind-mono.webp"
+    ],
+    "creation_date": "2026-12-12T04:20:36Z",
+    "recently_added": true
+  },
+  {
+    "id": "a7a5e6ab-bd52-4726-8ebe-11712efe221e",
+    "name": "refind-ps2-theme",
+    "description": "PS2 browser-style theme for rEFInd",
+    "link": "https://github.com/Ssector7/refind-ps2-theme",
+    "user": "Ssector7",
+    "user_url": "https://github.com/Ssector7",
+    "images": [
+      "/src/assets/refind-ps2-theme.webp"
+    ],
+    "creation_date": "2026-12-13T03:36:10Z",
+    "recently_added": true
+  },
+  {
+    "id": "f73be70f-ba78-410e-92d1-7874468645cb",
+    "name": "refind-jjk",
+    "description": "Dark Jujutsu Kaisen-inspired theme for the rEFInd boot manager",
+    "link": "https://github.com/akpsan/refind-jjk",
+    "user": "akpsan",
+    "user_url": "https://github.com/akpsan",
+    "images": [
+      "/src/assets/refind-jjk.webp"
+    ],
+    "creation_date": "2026-11-27T22:57:14Z",
+    "recently_added": true
+  },
+  {
     "id": "07362e1f-bbb3-4090-a88f-7d2ccb2e8b5c",
     "name": "purrr-boot",
     "description": "Minimal cat theme with line drawn kitties as OS icons, a cushion selector and a napping cat. Cream, night, OLED and purrr palettes, plus a Plymouth splash",
@@ -13,7 +65,7 @@
       "/src/assets/purrr-boot-purrr.webp"
     ],
     "creation_date": "2026-12-02T23:21:57Z",
-    "recently_added": true
+    "recently_added": false
   },
   {
     "id": "ec06335a-1bc0-4b02-8e34-034f6dc3181f",
@@ -27,7 +79,7 @@
       "/src/assets/refindplus-bazzite-pneaple-1.webp"
     ],
     "creation_date": "2026-10-16T17:12:18Z",
-    "recently_added": true
+    "recently_added": false
   },
   {
     "id": "0627232b-e553-456a-9f33-f9ecef87a846",
@@ -40,7 +92,7 @@
       "/src/assets/material3-boot.webp"
     ],
     "creation_date": "2026-10-11T08:56:24Z",
-    "recently_added": true
+    "recently_added": false
   },
   {
     "id": "55bc1ba5-412c-4926-b29b-02ad2c6ce72e",
