@@ -28,7 +28,10 @@ export default function Card({
   return (
     <div className="w-full">
       <div className="relative">
-        <div className="aspect-video h-auto overflow-hidden rounded-lg transition duration-200 ease-in-out lg:hover:-translate-y-1 lg:hover:shadow-xl">
+        <div
+          data-vt={slug}
+          className="aspect-video h-auto overflow-hidden rounded-lg transition duration-200 ease-in-out lg:hover:-translate-y-1 lg:hover:shadow-xl"
+        >
           <a href={`/themes/${slug}/`}>
             {images.length === 0 ? (
               <ImagePlaceholder />

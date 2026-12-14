@@ -97,6 +97,46 @@ const fullImageUrl = new URL(image, url).toString();
         document.documentElement.classList.remove("dark");
       }
     </script>
+    <script is:inline>
+      // Morph the theme image between a card and its preview page. Only the
+      // element matching the theme being opened (or left) gets named, at the
+      // moment of navigating. Must be in <head> to catch `pagereveal`.
+      {
+        const slugOf = (url) =>
+          url && new URL(url).pathname.match(/^\/themes\/([^/]+)\/?$/)?.[1];
+
+        const nameImage = async (transition, from, to) => {
+          const slug = slugOf(to) || slugOf(from);
+          const image =
+            slug && document.querySelector(`[data-vt="${CSS.escape(slug)}"]`);
+          if (!image) return;
+          image.style.viewTransitionName = "theme-preview";
+          try {
+            await transition.finished;
+          } finally {
+            // A page restored from bfcache must not keep the name
+            image.style.viewTransitionName = "";
+          }
+        };
+
+        window.addEventListener("pageswap", (event) => {
+          if (!event.viewTransition) return;
+          nameImage(
+            event.viewTransition,
+            location.href,
+            event.activation?.entry?.url
+          );
+        });
+        window.addEventListener("pagereveal", (event) => {
+          if (!event.viewTransition) return;
+          nameImage(
+            event.viewTransition,
+            window.navigation?.activation?.from?.url,
+            location.href
+          );
+        });
+      }
+    </script>
   </head>
 
   <body class="bg-gray-50 text-gray-900 dark:bg-gray-900 dark:text-white">
@@ -108,6 +148,19 @@ const fullImageUrl = new URL(image, url).toString();
   </body>
 </html>
 <style is:global>
+  /* Animate navigation between pages where the browser supports it */
+  @media (prefers-reduced-motion: no-preference) {
+    @view-transition {
+      navigation: auto;
+    }
+  }
+
+  /* Keep the image's rounded corners while it morphs */
+  ::view-transition-group(theme-preview) {
+    overflow: hidden;
+    border-radius: 0.5rem;
+  }
+
   /* Follow the site's theme toggle, not the OS, for native controls */
   :root {
     color-scheme: light;

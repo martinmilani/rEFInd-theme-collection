@@ -3,27 +3,42 @@ import { useRef, useState } from "react";
 interface ImageCarouselProps {
   images: string[];
   alt: string;
+  // Load the first image right away (the page's main image)
+  priority?: boolean;
 }
 
-function OptimizedImage({ src, alt }: { src: string; alt: string }) {
+function OptimizedImage({
+  src,
+  alt,
+  priority = false
+}: {
+  src: string;
+  alt: string;
+  priority?: boolean;
+}) {
   return (
     <img
       src={src}
       alt={alt}
-      loading="lazy"
+      loading={priority ? "eager" : "lazy"}
+      fetchPriority={priority ? "high" : "auto"}
       className="h-full w-full object-cover"
     />
   );
 }
 
-export default function ImageCarousel({ images, alt }: ImageCarouselProps) {
+export default function ImageCarousel({
+  images,
+  alt,
+  priority
+}: ImageCarouselProps) {
   const ref = useRef<HTMLDivElement>(null);
   const [activeIndex, setActiveIndex] = useState(0);
 
   if (images.length === 1) {
     return (
       <div className="aspect-video overflow-hidden rounded-lg">
-        <OptimizedImage src={images[0]} alt={alt} />
+        <OptimizedImage src={images[0]} alt={alt} priority={priority} />
       </div>
     );
   }
@@ -67,7 +82,11 @@ export default function ImageCarousel({ images, alt }: ImageCarouselProps) {
       >
         {images.map((image, i) => (
           <div key={i} className="min-w-full snap-start">
-            <OptimizedImage src={image} alt={`${alt} - Image ${i + 1}`} />
+            <OptimizedImage
+              src={image}
+              alt={`${alt} - Image ${i + 1}`}
+              priority={priority && i === 0}
+            />
           </div>
         ))}
       </div>
