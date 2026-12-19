@@ -1,5 +1,18 @@
 [
   {
+    "id": "a5b2dac4-3e2e-4217-8e0f-7abd6ce452b9",
+    "name": "neon-theme",
+    "description": "Retro neon theme for the GTA VI sunset wallpaper. RONBM icons in sunset colours, neon tube selector, plus a Plymouth splash",
+    "link": "https://github.com/FaeArtz/neon-theme",
+    "user": "FaeArtz",
+    "user_url": "https://github.com/FaeArtz",
+    "images": [
+      "/src/assets/neon-theme.webp"
+    ],
+    "creation_date": "2026-12-19T18:03:23Z",
+    "recently_added": true
+  },
+  {
     "id": "289dc723-be67-47a3-ac15-5c66fef1bf4a",
     "name": "fallout-refind-theme",
     "description": "Fallout rEFInd theme",
