@@ -1,5 +1,18 @@
 [
   {
+    "id": "f72f8bfa-1d15-4535-831c-2bf86e13cf2b",
+    "name": "rEFInd-theme",
+    "description": "A rEFInd theme specifically created for my laptop's dual boot on Ubuntu and Windows 11",
+    "link": "https://github.com/ayteyssi/rEFInd-theme",
+    "user": "ayteyssi",
+    "user_url": "https://github.com/ayteyssi",
+    "images": [
+      "/src/assets/ayteyssi-refind-theme.webp"
+    ],
+    "creation_date": "2026-12-19T03:40:21Z",
+    "recently_added": true
+  },
+  {
     "id": "a5b2dac4-3e2e-4217-8e0f-7abd6ce452b9",
     "name": "neon-theme",
     "description": "Retro neon theme for the GTA VI sunset wallpaper. RONBM icons in sunset colours, neon tube selector, plus a Plymouth splash",
@@ -10,7 +23,7 @@
       "/src/assets/neon-theme.webp"
     ],
     "creation_date": "2026-12-19T18:03:23Z",
-    "recently_added": true
+    "recently_added": false
   },
   {
     "id": "289dc723-be67-47a3-ac15-5c66fef1bf4a",
@@ -23,7 +36,7 @@
       "/src/assets/fallout-refind-theme.webp"
     ],
     "creation_date": "2026-11-28T10:52:44Z",
-    "recently_added": true
+    "recently_added": false
   },
   {
     "id": "0fd1944a-8989-451d-b461-79da3f7df981",
@@ -36,7 +49,7 @@
       "/src/assets/refind-mono.webp"
     ],
     "creation_date": "2026-12-12T04:20:36Z",
-    "recently_added": true
+    "recently_added": false
   },
   {
     "id": "a7a5e6ab-bd52-4726-8ebe-11712efe221e",
@@ -49,7 +62,7 @@
       "/src/assets/refind-ps2-theme.webp"
     ],
     "creation_date": "2026-12-13T03:36:10Z",
-    "recently_added": true
+    "recently_added": false
   },
   {
     "id": "f73be70f-ba78-410e-92d1-7874468645cb",
@@ -62,7 +75,7 @@
       "/src/assets/refind-jjk.webp"
     ],
     "creation_date": "2026-11-27T22:57:14Z",
-    "recently_added": true
+    "recently_added": false
   },
   {
     "id": "07362e1f-bbb3-4090-a88f-7d2ccb2e8b5c",
