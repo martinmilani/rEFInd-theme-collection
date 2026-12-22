@@ -1,5 +1,21 @@
 [
   {
+    "id": "70925fad-4c1b-45f9-a2c7-1ca633f90e88",
+    "name": "refind-segue",
+    "description": "Segue is a minimal, monochrome rEFInd theme with a short selection underline and an optional toolbar.",
+    "link": "https://github.com/irisblur17/refind-segue",
+    "user": "irisblur17",
+    "user_url": "https://github.com/irisblur17",
+    "images": [
+      "/src/assets/refind-segue.webp",
+      "/src/assets/refind-segue-1.webp",
+      "/src/assets/refind-segue-2.webp",
+      "/src/assets/refind-segue-3.webp"
+    ],
+    "creation_date": "2026-12-22T02:37:31Z",
+    "recently_added": true
+  },
+  {
     "id": "f72f8bfa-1d15-4535-831c-2bf86e13cf2b",
     "name": "rEFInd-theme",
     "description": "A rEFInd theme specifically created for my laptop's dual boot on Ubuntu and Windows 11",
