@@ -6,6 +6,7 @@ import ImageCarousel from "@components/ImageCarousel.tsx";
 import ImagePlaceholder from "@components/ImagePlaceholder.tsx";
 import InstallGuide from "@components/InstallGuide.astro";
 import GitHubIcon from "@icons/GitHubIcon.astro";
+import CodebergIcon from "@icons/CodebergIcon.astro";
 import { getPopularity } from "@src/utils/popularity";
 import { themePageUrl, themeStructuredData } from "@src/utils/structuredData";
 import { resolveThemeImages } from "@src/utils/themeImages";
@@ -38,6 +39,10 @@ export const getStaticPaths = (async () => {
 const { theme, themes } = Astro.props as { theme: Theme; themes: Theme[] };
 const { name, description, link, user, user_url } = theme.data;
 const slug = themeSlug(link);
+const HostIcon = link.startsWith("https://github.com/")
+  ? GitHubIcon
+  : CodebergIcon;
+const hostName = link.startsWith("https://github.com/") ? "GitHub" : "Codeberg";
 const images = resolveThemeImages(theme);
 const { scores } = getPopularity(themes);
 
@@ -126,7 +131,7 @@ const metaDescription = (
               target="_blank"
               rel="noopener noreferrer"
               class="inline-flex items-center gap-x-1 font-medium text-gray-900 transition hover:text-dracula-400 dark:text-white dark:hover:text-dracula-400"
-              ><GitHubIcon class="size-4" />{user}</a
+              ><HostIcon class="size-4" />{user}</a
             >
           </p>
           <div class="mt-6 flex flex-col gap-3 sm:flex-row lg:flex-col">
@@ -141,7 +146,7 @@ const metaDescription = (
               target="_blank"
               rel="noopener noreferrer"
               class="inline-flex items-center justify-center gap-x-2 rounded-lg border border-gray-300 px-5 py-3 text-sm font-medium text-gray-900 transition hover:border-dracula-400 hover:text-dracula-600 focus:outline-none focus-visible:ring-4 focus-visible:ring-dracula-200 dark:border-gray-600 dark:text-white dark:hover:border-dracula-400 dark:hover:text-dracula-300 dark:focus-visible:ring-dracula-800"
-              ><GitHubIcon class="size-5" />View on GitHub</a
+              ><HostIcon class="size-5" />View on {hostName}</a
             >
           </div>
         </header>

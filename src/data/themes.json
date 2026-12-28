@@ -1,5 +1,32 @@
 [
   {
+    "id": "e378f329-d7f9-4f5c-b606-55ba2c692204",
+    "name": "Tuskotlo",
+    "description": "A rEFInd theme with a black background and OS icons held in a pair of hands",
+    "link": "https://codeberg.org/igorsynak/Tuskotlo",
+    "user": "igorsynak",
+    "user_url": "https://codeberg.org/igorsynak",
+    "images": [
+      "/src/assets/Tuskotlo-0.webp"
+    ],
+    "creation_date": "2026-12-28T10:58:27Z",
+    "recently_added": true
+  },
+  {
+    "id": "1f3e1b9b-114d-43ea-a1a2-59b9630d2c3a",
+    "name": "Tahoe-rEFInd-Theme",
+    "description": "A clean, modern rEFInd theme inspired by macOS Tahoe's Liquid Glass design, with light and dark modes",
+    "link": "https://github.com/voduong404/Tahoe-rEFInd-Theme",
+    "user": "voduong404",
+    "user_url": "https://github.com/voduong404",
+    "images": [
+      "/src/assets/Tahoe-rEFInd-Theme-0.webp",
+      "/src/assets/Tahoe-rEFInd-Theme-1.webp"
+    ],
+    "creation_date": "2025-12-19T05:54:48Z",
+    "recently_added": true
+  },
+  {
     "id": "70925fad-4c1b-45f9-a2c7-1ca633f90e88",
     "name": "refind-segue",
     "description": "Segue is a minimal, monochrome rEFInd theme with a short selection underline and an optional toolbar.",
@@ -1777,11 +1804,12 @@
     "id": "b9674c05-7561-4f04-aa27-1dcea7889ce6",
     "name": "Refind-theme-Fluent-dark",
     "description": "Fluent Theme for rEFInd",
-    "link": "https://github.com/voduong404/rEFInd-All-Themes",
+    "link": "https://github.com/voduong404/Fluent-rEFInd-Theme",
     "user": "voduong404",
     "user_url": "https://github.com/voduong404",
     "images": [
-      "/src/assets/Refind-theme-Fluent-dark-0.webp"
+      "/src/assets/Refind-theme-Fluent-dark-0.webp",
+      "/src/assets/Refind-theme-Fluent-light-0.webp"
     ],
     "recently_added": false,
     "creation_date": "2024-11-05T16:54:54Z",

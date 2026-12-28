@@ -1,4 +1,5 @@
 import GitHubIcon from "@src/icons/GitHubIcon.tsx";
+import CodebergIcon from "@src/icons/CodebergIcon.tsx";
 import ImageCarousel from "./ImageCarousel";
 import ImagePlaceholder from "./ImagePlaceholder.tsx";
 
@@ -74,7 +75,11 @@ export default function Card({
               rel="noopener noreferrer"
               className="mt-2 flex items-center gap-x-1 text-xs font-normal text-gray-900/70 transition hover:text-dracula-400 dark:text-white/70 dark:hover:text-dracula-400"
             >
-              <GitHubIcon className="size-4" />
+              {user_url.startsWith("https://github.com/") ? (
+                <GitHubIcon className="size-4" />
+              ) : (
+                <CodebergIcon className="size-4" />
+              )}
               {user}
             </a>
           </div>

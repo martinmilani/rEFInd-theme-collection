@@ -1,10 +1,6 @@
-// `https://github.com/Owner/Repo?tab=readme-ov-file` → `Owner/Repo`
+// `https://github.com/Owner/Repo?tab=readme-ov-file` → `Owner/Repo`, on any host
 function repoPath(link: string): string {
-  return link
-    .trim()
-    .split(/[?#]/)[0]
-    .replace(/^https:\/\/github\.com\//i, "")
-    .replace(/\/+$/, "");
+  return repoUrl(link).replace(/^https:\/\/[^/]+\//i, "");
 }
 
 // `https://github.com/Owner/Repo` → `owner--repo`
@@ -19,5 +15,5 @@ export function repoName(link: string): string {
 
 // Repo URL without query or fragment, for clone commands
 export function repoUrl(link: string): string {
-  return `https://github.com/${repoPath(link)}`;
+  return link.trim().split(/[?#]/)[0].replace(/\/+$/, "");
 }
