@@ -1,5 +1,18 @@
 [
   {
+    "id": "be4c12b1-c075-4267-82b6-72a460399384",
+    "name": "refind-dualboot-theme",
+    "description": "Clean dark rEFInd Ubuntu/Windows dual-boot selector with exact theme, icons, and sizes (Antigravity-ready)",
+    "link": "https://github.com/nodetwelve/refind-dualboot-theme",
+    "user": "nodetwelve",
+    "user_url": "https://github.com/nodetwelve",
+    "images": [
+      "/src/assets/refind-dualboot-theme.webp"
+    ],
+    "creation_date": "2026-12-23T08:02:32Z",
+    "recently_added": true
+  },
+  {
     "id": "e378f329-d7f9-4f5c-b606-55ba2c692204",
     "name": "Tuskotlo",
     "description": "A rEFInd theme with a black background and OS icons held in a pair of hands",
@@ -10,7 +23,7 @@
       "/src/assets/Tuskotlo-0.webp"
     ],
     "creation_date": "2026-12-28T10:58:27Z",
-    "recently_added": true
+    "recently_added": false
   },
   {
     "id": "1f3e1b9b-114d-43ea-a1a2-59b9630d2c3a",
@@ -24,7 +37,7 @@
       "/src/assets/Tahoe-rEFInd-Theme-1.webp"
     ],
     "creation_date": "2025-12-19T05:54:48Z",
-    "recently_added": true
+    "recently_added": false
   },
   {
     "id": "70925fad-4c1b-45f9-a2c7-1ca633f90e88",
@@ -40,7 +53,7 @@
       "/src/assets/refind-segue-3.webp"
     ],
     "creation_date": "2026-12-22T02:37:31Z",
-    "recently_added": true
+    "recently_added": false
   },
   {
     "id": "f72f8bfa-1d15-4535-831c-2bf86e13cf2b",
@@ -53,7 +66,7 @@
       "/src/assets/ayteyssi-refind-theme.webp"
     ],
     "creation_date": "2026-12-19T03:40:21Z",
-    "recently_added": true
+    "recently_added": false
   },
   {
     "id": "a5b2dac4-3e2e-4217-8e0f-7abd6ce452b9",
