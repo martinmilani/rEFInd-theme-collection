@@ -1,4 +1,18 @@
 [
+
+    {
+    "id": "4444bf2b-266a-4a35-9367-820fb8b0366a",
+    "name": "refind-theme-dunedainos",
+    "description": "A dark starry-night theme with a forest skyline, emerald accents and real OS logos, from DunedainOS",
+    "link": "https://github.com/swojlinux/refind-theme-dunedainos",
+    "user": "swojlinux",
+    "user_url": "https://github.com/swojlinux",
+    "images": [
+      "/src/assets/swojlinux-refind-theme-dunedainos.webp"
+    ],
+    "creation_date": "2026-12-31T16:03:00Z",
+    "recently_added": true
+  },
   {
     "id": "e378f329-d7f9-4f5c-b606-55ba2c692204",
     "name": "Tuskotlo",
